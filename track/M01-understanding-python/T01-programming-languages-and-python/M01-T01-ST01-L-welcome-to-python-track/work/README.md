@@ -2,25 +2,25 @@
 
 ## My Name
 
-Write your name.
+Vishnu
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+I learned in foundation month loop, condtion, dission and I learned to write psudocode and algoritham it help to understand the problem.
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+I learned python in my college days so i selected python
 
 ## My Career Goal
 
-Write the role you want to achieve.
+I want to become python full stact developer
 
 ## What I Understood Today
 
-Complete these sentences:
+Complete these sentences: Today I understand how to push python file in git 
 
-Programming means:
+Programming means: Programming means it a 
 
 Python is:
 
